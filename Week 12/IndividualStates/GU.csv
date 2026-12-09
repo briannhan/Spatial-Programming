@@ -1,0 +1,2 @@
+case_id,faa_ors,faa_asn,usgs_pr_id,eia_id,t_state,t_county,t_fips,p_name,p_year,p_tnum,p_cap,t_manu,t_model,t_cap,t_hh,t_rd,t_rsa,t_ttlh,t_retrofit,t_retro_yr,t_offshore,t_conf_atr,t_conf_loc,t_img_date,t_img_src,xlong,ylat
+3063607,,2013-WTW-2712-OE,,,GU,Guam,66010.0,Guam Power Authority Wind Turbine,2016.0,1,0.275,Vergnet,GEV MP-C,275.0,55.0,32.0,804.25,71.0,0,,0,1,3,8/10/2017,Vantor,144.722656,13.389381

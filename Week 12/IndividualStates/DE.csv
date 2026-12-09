@@ -1,0 +1,2 @@
+case_id,faa_ors,faa_asn,usgs_pr_id,eia_id,t_state,t_county,t_fips,p_name,p_year,p_tnum,p_cap,t_manu,t_model,t_cap,t_hh,t_rd,t_rsa,t_ttlh,t_retrofit,t_retro_yr,t_offshore,t_conf_atr,t_conf_loc,t_img_date,t_img_src,xlong,ylat
+3029663,10-020303,2009-WTE-10287-OE,18031.0,57176.0,DE,Sussex County,10005.0,University of Delaware,2010.0,1,2.0,Gamesa,G90-2.0,2000.0,78.0,90.0,6361.73,123.1,0,,0,3,3,,Bing Maps Aerial,-75.164902,38.78289

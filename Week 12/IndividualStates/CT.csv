@@ -1,0 +1,4 @@
+case_id,faa_ors,faa_asn,usgs_pr_id,eia_id,t_state,t_county,t_fips,p_name,p_year,p_tnum,p_cap,t_manu,t_model,t_cap,t_hh,t_rd,t_rsa,t_ttlh,t_retrofit,t_retro_yr,t_offshore,t_conf_atr,t_conf_loc,t_img_date,t_img_src,xlong,ylat
+3073488,,,,,CT,New Haven County,9009.0,Phoenix Press,2010.0,1,0.1,Northern Power Systems,NPS-100,100.0,,,,,0,,0,2,3,9/8/2016,Vantor,-72.901932,41.301205
+3049139,09-022445,2014-WTE-1802-OE,,60700.0,CT,Litchfield County,9005.0,Wind Colebrook South,2015.0,2,5.0,GE Wind,GE2.85-103,2850.0,91.7,103.0,8332.29,143.3,0,,0,3,3,5/24/2017,Vantor,-73.145027,41.964752
+3049138,09-022444,2014-WTE-1801-OE,,60700.0,CT,Litchfield County,9005.0,Wind Colebrook South,2015.0,2,5.0,GE Wind,GE2.85-103,2850.0,91.7,103.0,8332.29,143.3,0,,0,3,3,5/24/2017,Vantor,-73.145882,41.962429

@@ -1,0 +1,2 @@
+case_id,faa_ors,faa_asn,usgs_pr_id,eia_id,t_state,t_county,t_fips,p_name,p_year,p_tnum,p_cap,t_manu,t_model,t_cap,t_hh,t_rd,t_rsa,t_ttlh,t_retrofit,t_retro_yr,t_offshore,t_conf_atr,t_conf_loc,t_img_date,t_img_src,xlong,ylat
+3134677,,,,,KY,Mercer County,21167.0,unknown Mercer County,,1,,,,,,,,,0,,0,1,3,9/16/2024,Vantor,-84.723106,37.779549

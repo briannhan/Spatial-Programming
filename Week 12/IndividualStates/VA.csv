@@ -1,0 +1,16 @@
+case_id,faa_ors,faa_asn,usgs_pr_id,eia_id,t_state,t_county,t_fips,p_name,p_year,p_tnum,p_cap,t_manu,t_model,t_cap,t_hh,t_rd,t_rsa,t_ttlh,t_retrofit,t_retro_yr,t_offshore,t_conf_atr,t_conf_loc,t_img_date,t_img_src,xlong,ylat
+3142017,51-096629,2022-WTE-241-OE,,,VA,Botetourt County,51023.0,unknown Botetourt County,,13,,,,,,,,,0,,0,1,2,7/31/2026,Planet,-79.711143,37.71574
+3142153,51-096625,2022-WTE-249-OE,,,VA,Botetourt County,51023.0,unknown Botetourt County,,13,,,,,,,,,0,,0,1,1,7/31/2026,Planet,-79.72715,37.694775
+3141962,51-096624,2022-WTE-248-OE,,,VA,Botetourt County,51023.0,unknown Botetourt County,,13,,,,,,,,,0,,0,1,1,7/31/2026,Planet,-79.72493,37.697647
+3142020,51-096631,2022-WTE-242-OE,,,VA,Botetourt County,51023.0,unknown Botetourt County,,13,,,,,,,,,0,,0,1,3,7/31/2026,Planet,-79.712822,37.713188
+3142014,51-096626,2022-WTE-239-OE,,,VA,Botetourt County,51023.0,unknown Botetourt County,,13,,,,,,,,,0,,0,1,2,7/31/2026,Planet,-79.706696,37.72023
+3141982,51-096628,2022-WTE-237-OE,,,VA,Botetourt County,51023.0,unknown Botetourt County,,13,,,,,,,,,0,,0,1,2,7/31/2026,Planet,-79.701096,37.723827
+3142134,51-096630,2022-WTE-240-OE,,,VA,Botetourt County,51023.0,unknown Botetourt County,,13,,,,,,,,,0,,0,1,2,7/31/2026,Planet,-79.70945,37.718273
+3141919,51-096632,2022-WTE-238-OE,,,VA,Botetourt County,51023.0,unknown Botetourt County,,13,,,,,,,,,0,,0,1,2,7/31/2026,Planet,-79.703819,37.721958
+3141868,51-096620,2022-WTE-247-OE,,,VA,Botetourt County,51023.0,unknown Botetourt County,,13,,,,,,,,,0,,0,1,1,7/31/2026,Planet,-79.723419,37.700336
+3142082,51-096623,2022-WTE-246-OE,,,VA,Botetourt County,51023.0,unknown Botetourt County,,13,,,,,,,,,0,,0,1,1,7/31/2026,Planet,-79.721161,37.703175
+3142096,51-096622,2022-WTE-244-OE,,,VA,Botetourt County,51023.0,unknown Botetourt County,,13,,,,,,,,,0,,0,1,3,7/31/2026,Planet,-79.716797,37.707657
+3142021,51-096627,2022-WTE-243-OE,,,VA,Botetourt County,51023.0,unknown Botetourt County,,13,,,,,,,,,0,,0,1,3,7/31/2026,Planet,-79.714775,37.710777
+3141950,51-096621,2022-WTE-245-OE,,,VA,Botetourt County,51023.0,unknown Botetourt County,,13,,,,,,,,,0,,0,1,3,7/31/2026,Planet,-79.717522,37.704865
+3132946,51-094375,2023-WTE-569-OE,,,VA,Virginia Beach city,51810.0,unknown Virginia Beach city,2024.0,2,,,,,,,,,0,,0,1,3,12/31/2023,Vantor,-76.098091,36.903801
+3132739,51-094374,2023-WTE-570-OE,,,VA,Virginia Beach city,51810.0,unknown Virginia Beach city,2024.0,2,,,,,,,,,0,,0,1,3,12/31/2023,Vantor,-76.096695,36.903934

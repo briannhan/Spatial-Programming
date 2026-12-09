@@ -1,0 +1,7 @@
+case_id,faa_ors,faa_asn,usgs_pr_id,eia_id,t_state,t_county,t_fips,p_name,p_year,p_tnum,p_cap,t_manu,t_model,t_cap,t_hh,t_rd,t_rsa,t_ttlh,t_retrofit,t_retro_yr,t_offshore,t_conf_atr,t_conf_loc,t_img_date,t_img_src,xlong,ylat
+3043327,34-021113,2012-WTE-729-OE,34129.0,56964.0,NJ,Hudson County,34017.0,Bayonne Wind Energy Project,2012.0,1,1.5,Leitner Poma,LTW-77,1500.0,65.0,77.0,4656.63,103.6,0,,0,3,3,10/12/2020,Vantor,-74.117699,40.652794
+3017508,34-001022,2006-AEA-2650-OE,34128.0,56300.0,NJ,Atlantic County,34001.0,Jersey Atlantic Wind Farm,2005.0,5,7.5,GE Wind,GE1.5-77,1500.0,80.0,77.0,4656.63,118.6,0,,0,3,3,,Bing Maps Aerial,-74.448502,39.383892
+3017511,34-001025,2006-AEA-2653-OE,34127.0,56300.0,NJ,Atlantic County,34001.0,Jersey Atlantic Wind Farm,2005.0,5,7.5,GE Wind,GE1.5-77,1500.0,80.0,77.0,4656.63,118.6,0,,0,3,3,,Bing Maps Aerial,-74.445496,39.382591
+3017512,34-001026,2006-AEA-2654-OE,34125.0,56300.0,NJ,Atlantic County,34001.0,Jersey Atlantic Wind Farm,2005.0,5,7.5,GE Wind,GE1.5-77,1500.0,80.0,77.0,4656.63,118.6,0,,0,3,3,,Bing Maps Aerial,-74.447701,39.381092
+3017509,34-001023,2006-AEA-2651-OE,34126.0,56300.0,NJ,Atlantic County,34001.0,Jersey Atlantic Wind Farm,2005.0,5,7.5,GE Wind,GE1.5-77,1500.0,80.0,77.0,4656.63,118.6,0,,0,3,3,,Bing Maps Aerial,-74.450401,39.382294
+3017510,34-001024,2006-AEA-2652-OE,34124.0,56300.0,NJ,Atlantic County,34001.0,Jersey Atlantic Wind Farm,2005.0,5,7.5,GE Wind,GE1.5-77,1500.0,80.0,77.0,4656.63,118.6,0,,0,3,3,,Bing Maps Aerial,-74.4496,39.379993
